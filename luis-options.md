@@ -1,4 +1,5 @@
-```const luisApplication = {
+```
+const luisApplication = {
     applicationId: luisConfig.appId,
     endpointKey: luisConfig.subscriptionKey || luisConfig.authoringKey,
     azureRegion: luisConfig.region
